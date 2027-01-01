@@ -1,4 +1,4 @@
-# IA-data-analytics-project-python-F-Store-F-
+# IA-data-analytics-project-python-F-Store
 
 Simple project of IA Data analysis practices using Python based on created imaginary data created about a imaginary  store market that should be located in Egypt and sells locally and internationally , the market has 5 store branches with distinct 5 database sources.
 The IA goal is to give insights and recommendations to Management based on this data
